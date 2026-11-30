@@ -8,7 +8,7 @@ import json
 
 from orchestrator import run_research, model_to_dict
 
-app = FastAPI(title="InsightForge AI Market Research & Strategy Engine")
+app = FastAPI(title="McKinsey: AI Market Research & Strategy Engine")
 
 # Website (Frontend) ko Python backend se connect karne ke liye CORS allow kar rahe hain
 app.add_middleware(

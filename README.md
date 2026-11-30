@@ -1,10 +1,10 @@
 <div align="center">
 
-<img src="assets/insightforge-banner.svg" alt="InsightForge — AI market research engine" width="100%">
+<img src="assets/mckinsey-market-research-banner.svg" alt="McKinsey: AI Market Research & Strategy Engine" width="100%">
 
-### Turn a research question into a sourced, reviewable strategy brief.
+# McKinsey: AI Market Research & Strategy Engine
 
-An independent portfolio project by **Amit Karmakar** · [Portfolio](https://amit-karmakar-data-portfolio.amitkarmakar760.chatgpt.site/) · [GitHub](https://github.com/amitkarmakar760-glitch)
+An independent educational project by **Amit Karmakar** · [Portfolio](https://amit-karmakar-data-portfolio.amitkarmakar760.chatgpt.site/) · [GitHub](https://github.com/amitkarmakar760-glitch)
 
 [![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?logo=python&logoColor=white)](https://www.python.org/)
 [![FastAPI](https://img.shields.io/badge/API-FastAPI-009688?logo=fastapi&logoColor=white)](https://fastapi.tiangolo.com/)
@@ -18,7 +18,7 @@ An independent portfolio project by **Amit Karmakar** · [Portfolio](https://ami
 
 ## The idea
 
-InsightForge is a multi-agent research workflow for exploring a market question. It plans focused searches, gathers and checks evidence, separates accepted claims from items needing review, then assembles findings, charts and a PDF report. The project is an independent educational prototype and is **not affiliated with McKinsey & Company or any consulting firm**.
+This is an independent, multi-agent research workflow for exploring a market question. It plans focused searches, gathers and checks evidence, separates accepted claims from items needing review, then assembles findings, charts and a PDF report. Despite the project title, this educational prototype is **not affiliated with McKinsey & Company or any consulting firm**.
 
 ## Research flow
 

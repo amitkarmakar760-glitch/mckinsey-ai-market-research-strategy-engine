@@ -1,4 +1,4 @@
-# InsightForge browser interface
+# McKinsey: AI Market Research & Strategy Engine — browser interface
 
 This folder contains the browser-facing research intake page and its small Express server. The UI gathers the research question, market, geography, timeframe and competitors, then displays results returned by the Python research API.
 

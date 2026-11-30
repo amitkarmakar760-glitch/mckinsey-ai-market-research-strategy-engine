@@ -19,7 +19,7 @@ app.use(express.static(path.join(__dirname, 'public')));
 app.get('/api/health', (req, res) => {
   res.json({
     status: 'ok',
-    service: 'InsightForge AI Market Research Engine - Frontend Server',
+    service: 'McKinsey: AI Market Research & Strategy Engine - Frontend Server',
     timestamp: new Date().toISOString()
   });
 });
@@ -149,7 +149,7 @@ app.use((req, res) => {
 // Start Express server
 app.listen(PORT, () => {
   console.log(`================================================================`);
-  console.log(` InsightForge AI Market Research Engine (Frontend Server)`);
+  console.log(` McKinsey: AI Market Research & Strategy Engine (Frontend Server)`);
   console.log(` Running locally at: http://localhost:${PORT}`);
   console.log(` Architecture: Node.js + Express + Vanilla HTML/CSS/JS`);
   console.log(`================================================================`);

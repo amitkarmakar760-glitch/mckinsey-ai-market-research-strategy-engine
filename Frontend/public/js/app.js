@@ -1,5 +1,5 @@
 /**
- * InsightForge | AI Market Research
+ * McKinsey: AI Market Research & Strategy Engine
  * Client-Side Application Logic Connected to FastAPI Backend
  */
 
@@ -254,7 +254,7 @@ document.addEventListener('DOMContentLoaded', () => {
     openModal(
       'Consulting Research Methodology',
       `
-        <p><strong>InsightForge</strong> follows a multi-agent research workflow:</p>
+        <p><strong>McKinsey: AI Market Research &amp; Strategy Engine</strong> follows a multi-agent research workflow:</p>
         <ol style="margin: 12px 0 12px 20px; line-height: 1.8;">
           <li><strong>Planner Agent:</strong> Breaks down research questions into structured sub-tasks.</li>
           <li><strong>Search & Extraction Agents:</strong> Gathers live web evidence via Tavily & Gemini.</li>

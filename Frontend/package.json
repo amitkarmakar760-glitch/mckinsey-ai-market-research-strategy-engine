@@ -1,7 +1,7 @@
 {
-  "name": "insightforge-market-research-frontend",
+  "name": "mckinsey-ai-market-research-frontend",
   "version": "1.0.0",
-  "description": "InsightForge AI Market Research Engine browser interface",
+  "description": "McKinsey: AI Market Research & Strategy Engine browser interface",
   "main": "server.js",
   "scripts": {
     "start": "node server.js",
