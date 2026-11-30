@@ -1,0 +1,22 @@
+{
+  "name": "insightforge-market-research-frontend",
+  "version": "1.0.0",
+  "description": "InsightForge AI Market Research Engine browser interface",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "keywords": [
+    "market-research",
+    "ai-research",
+    "strategy-engine",
+    "portfolio-project"
+  ],
+  "author": "AlmaBetter Student Developer",
+  "license": "ISC",
+  "dependencies": {
+    "cors": "^2.8.6",
+    "express": "^5.3.0"
+  }
+}

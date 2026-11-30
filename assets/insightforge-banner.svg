@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="title desc">
+  <title id="title">InsightForge — AI Market Research Engine</title>
+  <desc id="desc">A dark navy and blue banner with a connected evidence graph.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0b1220"/><stop offset="1" stop-color="#14284a"/></linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#68e1fd"/><stop offset="1" stop-color="#8c7bff"/></linearGradient>
+    <filter id="glow"><feGaussianBlur stdDeviation="9" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  </defs>
+  <rect width="1200" height="300" rx="26" fill="url(#bg)"/>
+  <circle cx="1000" cy="115" r="118" fill="#3568ff" opacity=".12"/>
+  <g fill="none" stroke="url(#accent)" stroke-width="2" opacity=".52">
+    <path d="M850 94 930 60 1017 91 1082 48M850 94 915 151 1017 91 1070 169 1135 125M915 151 989 218 1070 169M1017 91 989 218"/>
+  </g>
+  <g fill="#a8edff" filter="url(#glow)"><circle cx="850" cy="94" r="6"/><circle cx="930" cy="60" r="5"/><circle cx="1017" cy="91" r="7"/><circle cx="1082" cy="48" r="5"/><circle cx="915" cy="151" r="6"/><circle cx="1070" cy="169" r="6"/><circle cx="989" cy="218" r="5"/><circle cx="1135" cy="125" r="5"/></g>
+  <rect x="70" y="66" width="5" height="38" rx="2.5" fill="url(#accent)"/>
+  <text x="96" y="98" fill="#f7fbff" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="48" font-weight="700" letter-spacing="-.8">InsightForge</text>
+  <text x="72" y="151" fill="#b9c9e2" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="22">AI Market Research &amp; Strategy Engine</text>
+  <text x="72" y="213" fill="#8ca4c5" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="16" letter-spacing="2.2">PLAN  ·  SEARCH  ·  VALIDATE  ·  SYNTHESIZE</text>
+</svg>
